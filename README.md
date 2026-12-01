@@ -131,6 +131,10 @@ Jangan mengimpor `main.py` hanya untuk mengambil fungsi pembersihan: kode tingka
 - Pastikan jumlah sampel dan ukuran pembagian data cukup untuk stratifikasi semua kategori. Filter minimal 4 baris saja tidak menjamin pembagian berhasil untuk setiap dataset pengganti.
 - Belum ada CLI interaktif, layanan prediksi, atau pengujian otomatis dalam repositori.
 
+### Lisensi
+
+Proyek ini menggunakan [MIT License](LICENSE). Copyright (c) 2026 yann-gamedev.
+
 ---
 
 ## English
@@ -234,3 +238,7 @@ Do not import `main.py` just to reuse its cleaning function: its module-level co
 - To replace the dataset, preserve the CSV headers and provide non-empty text in `item_name`, `description`, and `category`. The script does not explicitly handle missing values.
 - Ensure sample counts and split sizes support stratification across all categories. The minimum-4-row filter alone does not guarantee a valid split for every replacement dataset.
 - The repository does not yet include an interactive CLI, prediction service, or automated tests.
+
+### License
+
+This project is licensed under the [MIT License](LICENSE). Copyright (c) 2026 yann-gamedev.
